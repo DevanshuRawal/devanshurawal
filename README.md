@@ -41,9 +41,5 @@ Aspiring Software Developer | Java Developer | Full Stack Learner
 ## 💭 Developer Mindset
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-## 📈 GitHub Activity
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=devanshurawal&theme=github-dark)
-
 ---
 ![](https://komarev.com/ghpvc/?username=devanshurawal&label=Profile%20Views&color=39d353&style=for-the-badge)
