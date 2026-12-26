@@ -37,11 +37,6 @@ Aspiring Software Developer | Java Developer | Full Stack Learner
 <p align="center">
   <img src="https://raw.githubusercontent.com/devanshurawal/devanshurawal/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </p>
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=devanshurawal&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15" />
-</p>
 
 ## 💭 Developer Mindset
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
