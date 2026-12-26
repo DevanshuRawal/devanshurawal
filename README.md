@@ -46,10 +46,17 @@ Aspiring Software Developer | Java Developer | Full Stack Learner
 ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
 ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-# 📊 GitHub Streak:
+# 📊 GitHub Streak & Activity:
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=DevanshuRawal&theme=dark&hide_border=true" alt="GitHub Streak" />
 </p>
+
+| Area | Focus |
+| :--- | :--- |
+| **Core Languages** | Java, JavaScript, Python, C, PHP |
+| **Frameworks & Web** | React, Node.js, Express, Hibernate, Spring Boot (learning) |
+| **Data & Cloud** | MySQL, MongoDB, AWS, Azure, Power BI |
+| **Workflow & DevOps** | Git, GitHub, GitLab, Docker, Postman, TDD |
 
 ## 🐍 Contribution Snake
 <p align="center">
