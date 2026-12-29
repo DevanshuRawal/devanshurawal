@@ -43,14 +43,6 @@ I'm a **Software Developer** passionate about building reliable **Java backends*
   <img width="40%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=devanshurawal&theme=dark&hide_border=true&layout=compact" />
 </p>
 
-## 🏆 LeetCode Stats
-
-<p align="center">
-  <a href="https://leetcode.com/u/Devanshu27/">
-    <img src="https://leetcard.jacoblin.cool/Devanshu27?theme=dark&ext=heatmap" alt="Devanshu27 LeetCode Stats" />
-  </a>
-</p>
-
 ## 🐍 Contribution Snake
 
 <p align="center">
