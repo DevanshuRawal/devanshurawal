@@ -8,12 +8,11 @@
 
 # 💫 About Me
 
-- 🔭 I'm currently working on **Developing high-quality Java applications and Full Stack projects.**
-- 👯 I'm looking to collaborate on **Open Source Software, Backend Systems, and Real-World Development Projects.**
-- 🤝 I'm looking for help with **Distributed Systems, Cloud Technologies, and Software Architecture.**
-- 🌱 I'm currently learning **DSA, Spring Boot, React, SQL, System Design, and Cloud Computing.**
-- 💬 Ask me about **Java, OOP, DSA, Web Development, Git, GitHub, and Software Development.**
-- ⚡ Passionate about writing clean, maintainable code and solving complex problems. My goal is to become a **Professional Software Engineer** and build software that creates real-world impact.
+I'm a **Software Developer** passionate about building reliable **Java backends**, **Full Stack web apps**, and **AI / RAG systems** — turning complex ideas into clean, production-ready software.
+
+- 💻 **Core Focus:** Java, Spring Boot, React, TypeScript & AI/RAG architectures
+- 🚀 **Currently Exploring:** Distributed Systems, System Design & Cloud (AWS / Azure)
+- 🤝 **Open To:** Backend / Full Stack roles, Open Source & impactful engineering projects
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8+PC9zdmc+)](https://www.linkedin.com/in/devanshu-rawal/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/devanshu.raval27/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:devanshurawal27@gmail.com)
