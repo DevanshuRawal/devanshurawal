@@ -54,3 +54,7 @@ I'm a **Software Developer** passionate about building reliable **Java backends*
 
 ---
 ![](https://komarev.com/ghpvc/?username=devanshurawal&label=Profile%20Views&color=39d353&style=for-the-badge)
+
+<p align="center">
+  <img width="100%" src="assets/footer-wave.svg" alt="Thanks for visiting - Devanshu Rawal" />
+</p>
